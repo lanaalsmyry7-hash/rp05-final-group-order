@@ -1,9 +1,4 @@
 # Group Order Split
 
-Write one sentence here that describes your product.
-
-How to use it:
-
-How to add a change:
-
-Team:
+Group Order Split helps students who shop together from an online store decide
+if a shared order is allowed, and how much each person pays.
